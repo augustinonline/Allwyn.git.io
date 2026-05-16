@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Allwyn Charles | Resume</title>
+  <style>
+    :root {
+      --ink: #15211f;
+      --muted: #5e6d68;
+      --line: #d9e1dc;
+      --paper: #f5f7f4;
+      --panel: #ffffff;
+      --teal: #12786f;
+      --deep: #173c38;
+      --amber: #e5a83f;
+      --sans: Inter, Arial, Helvetica, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      line-height: 1.5;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .page {
+      width: min(860px, calc(100% - 32px));
+      margin: 28px auto;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      box-shadow: 0 18px 50px rgba(21, 33, 31, 0.12);
+    }
+
+    .header {
+      display: grid;
+      grid-template-columns: 1fr 140px;
+      gap: 26px;
+      padding: 34px 38px 28px;
+      color: white;
+      background: linear-gradient(135deg, var(--deep), #225f57);
+    }
+
+    .header h1 {
+      margin: 0 0 8px;
+      font-size: 2.75rem;
+      line-height: 0.98;
+      letter-spacing: 0;
+    }
+
+    .title {
+      margin: 0 0 18px;
+      color: #f7d89a;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .summary {
+      max-width: 620px;
+      margin: 0;
+      color: rgba(255, 255, 255, 0.84);
+      font-size: 1.02rem;
+    }
+
+    .photo {
+      width: 140px;
+      height: 140px;
+      border: 5px solid rgba(255, 255, 255, 0.22);
+      border-radius: 8px;
+      object-fit: cover;
+      align-self: start;
+    }
+
+    .content {
+      display: grid;
+      grid-template-columns: 0.72fr 1.28fr;
+      gap: 30px;
+      padding: 30px 38px 36px;
+    }
+
+    section {
+      break-inside: avoid;
+      margin-bottom: 22px;
+    }
+
+    h2 {
+      margin: 0 0 13px;
+      color: var(--teal);
+      font-size: 0.86rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    h3 {
+      margin: 0 0 4px;
+      font-size: 1.06rem;
+      line-height: 1.25;
+    }
+
+    p {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .item {
+      padding-bottom: 13px;
+      margin-bottom: 13px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .item:last-child {
+      margin-bottom: 0;
+      border-bottom: 0;
+    }
+
+    .meta {
+      margin-bottom: 8px;
+      color: var(--muted);
+      font-size: 0.92rem;
+      font-weight: 700;
+    }
+
+    ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+      color: var(--muted);
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .contact-list,
+    .skill-list {
+      display: grid;
+      gap: 9px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .contact-list li,
+    .skill-list li {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .pill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .pill-list li {
+      margin: 0;
+      padding: 6px 9px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #f8faf8;
+      color: var(--ink);
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+
+    .note {
+      padding: 14px;
+      border-left: 4px solid var(--amber);
+      background: #fff8e9;
+      color: #584125;
+      font-size: 0.94rem;
+    }
+
+    .printbar {
+      width: min(860px, calc(100% - 32px));
+      margin: 18px auto 0;
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+
+    .button {
+      min-height: 40px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 9px 14px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: white;
+      color: var(--ink);
+      font-weight: 800;
+    }
+
+    .button.primary {
+      border-color: var(--teal);
+      background: var(--teal);
+      color: white;
+    }
+
+    @media print {
+      @page {
+        size: A4;
+        margin: 8mm;
+      }
+
+      body {
+        background: white;
+      }
+
+      .printbar {
+        display: none;
+      }
+
+      .page {
+        width: 100%;
+        margin: 0;
+        border: 0;
+        box-shadow: none;
+      }
+
+      .header {
+        grid-template-columns: 1fr 112px;
+        gap: 18px;
+        padding: 18px 22px 16px;
+      }
+
+      .header h1 {
+        font-size: 2rem;
+      }
+
+      .title {
+        margin-bottom: 9px;
+        font-size: 0.78rem;
+      }
+
+      .summary,
+      p,
+      li,
+      .contact-list li,
+      .skill-list li {
+        font-size: 0.78rem;
+        line-height: 1.38;
+      }
+
+      .photo {
+        width: 112px;
+        height: 112px;
+      }
+
+      .content {
+        grid-template-columns: 0.68fr 1.32fr;
+        gap: 20px;
+        padding: 18px 22px 18px;
+      }
+
+      section {
+        margin-bottom: 12px;
+      }
+
+      h2 {
+        margin-bottom: 7px;
+        font-size: 0.68rem;
+      }
+
+      h3 {
+        font-size: 0.86rem;
+      }
+
+      .meta {
+        margin-bottom: 5px;
+        font-size: 0.72rem;
+      }
+
+      ul {
+        margin-top: 5px;
+        padding-left: 15px;
+      }
+
+      li {
+        margin-bottom: 3px;
+      }
+
+      .item {
+        padding-bottom: 8px;
+        margin-bottom: 8px;
+      }
+
+      .contact-list,
+      .skill-list {
+        gap: 5px;
+      }
+
+      .pill-list {
+        gap: 5px;
+      }
+
+      .pill-list li {
+        padding: 4px 6px;
+        font-size: 0.68rem;
+      }
+
+      .note {
+        padding: 8px 10px;
+        font-size: 0.72rem;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .header,
+      .content {
+        grid-template-columns: 1fr;
+      }
+
+      .photo {
+        width: 132px;
+        height: 132px;
+      }
+
+      .header h1 {
+        font-size: 2.45rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="printbar">
+    <a class="button" href="index.html">Portfolio</a>
+    <button class="button primary" onclick="window.print()">Print / Save PDF</button>
+  </div>
+
+  <article class="page">
+    <header class="header">
+      <div>
+        <h1>Allwyn Charles</h1>
+        <p class="title">Family Counseling Postgraduate Student</p>
+        <p class="summary">Master’s student in Family Counseling at Madras School of Social Work with a BSc Psychology background from Patrician College of Arts and Science. Interested in family wellbeing, empathetic listening, psychosocial support, and ethical counseling practice.</p>
+      </div>
+      <img class="photo" src="assets/allwyn-headshot.jpeg" alt="Allwyn Charles">
+    </header>
+
+    <div class="content">
+      <aside>
+        <section>
+          <h2>Contact</h2>
+          <ul class="contact-list">
+            <li>LinkedIn: linkedin.com/in/allwyn-charles-73a2a3281</li>
+            <li>Location: Chennai, Tamil Nadu</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Core Skills</h2>
+          <ul class="skill-list">
+            <li>Empathetic listening</li>
+            <li>Family systems awareness</li>
+            <li>Case understanding</li>
+            <li>Psychological observation</li>
+            <li>Confidentiality and boundaries</li>
+            <li>Communication support</li>
+            <li>Community orientation</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Areas of Interest</h2>
+          <ul class="pill-list">
+            <li>Family Counseling</li>
+            <li>Psychology</li>
+            <li>Mental Health</li>
+            <li>Relationship Support</li>
+            <li>Social Work</li>
+            <li>Psychoeducation</li>
+          </ul>
+        </section>
+
+      </aside>
+
+      <main>
+        <section>
+          <h2>Profile</h2>
+          <p>Developing counseling professional with academic training in psychology and ongoing postgraduate study in family counseling. Brings a calm, reflective, and person-centered approach to understanding client concerns, family dynamics, emotional wellbeing, and community contexts.</p>
+        </section>
+
+        <section>
+          <h2>Education</h2>
+          <div class="item">
+            <h3>Master’s Degree in Family Counseling</h3>
+            <p class="meta">Madras School of Social Work | Pursuing</p>
+            <ul>
+              <li>Developing knowledge in counseling practice, family wellbeing, psychosocial support, and social work-informed helping skills.</li>
+              <li>Building readiness for supervised fieldwork, case documentation, and ethical support settings.</li>
+            </ul>
+          </div>
+          <div class="item">
+            <h3>BSc Psychology</h3>
+            <p class="meta">Patrician College of Arts and Science | Completed</p>
+            <ul>
+              <li>Studied foundations of human behavior, mental processes, development, and psychological concepts.</li>
+              <li>Gained academic grounding for counseling and reflective understanding of people and relationships.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section>
+          <h2>Relevant Strengths</h2>
+          <div class="item">
+            <h3>Counseling Readiness</h3>
+            <ul>
+              <li>Interested in supporting individuals and families through active listening, respectful questioning, and emotional awareness.</li>
+              <li>Comfortable learning within structured supervision, feedback, and ethical professional boundaries.</li>
+            </ul>
+          </div>
+          <div class="item">
+            <h3>Academic Foundation</h3>
+            <ul>
+              <li>Combines psychology education with current family counseling training for a balanced clinical and social perspective.</li>
+              <li>Prepared to contribute to internships, NGO work, student wellbeing projects, and community mental health initiatives.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section>
+          <h2>Experience & Fieldwork</h2>
+          <p class="note">Seeking supervised fieldwork, internship exposure, counseling labs, case documentation practice, psychoeducation work, and community mental health learning opportunities.</p>
+        </section>
+      </main>
+    </div>
+  </article>
+</body>
+</html>

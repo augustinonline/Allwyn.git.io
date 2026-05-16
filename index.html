@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Allwyn Charles | Family Counseling Student</title>
+  <meta name="description" content="Portfolio for Allwyn Charles, a family counseling postgraduate student at Madras School of Social Work with a BSc Psychology background.">
+  <meta property="og:title" content="Allwyn Charles | Family Counseling Student">
+  <meta property="og:description" content="Psychology graduate and family counseling postgraduate student focused on empathetic listening, assessment, and community-centered mental health support.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/allwyn-headshot.jpeg">
+  <style>
+    :root {
+      --ink: #14201d;
+      --muted: #5d6d68;
+      --line: rgba(20, 32, 29, 0.14);
+      --paper: #f5f7f4;
+      --panel: #ffffff;
+      --deep: #173c38;
+      --teal: #12786f;
+      --blue: #0a66c2;
+      --sage: #dfe9dd;
+      --amber: #e6aa47;
+      --coral: #c76855;
+      --shadow: 0 24px 70px rgba(23, 60, 56, 0.16);
+      --radius: 8px;
+      --sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      background: rgba(23, 60, 56, 0.94);
+      color: white;
+      backdrop-filter: blur(16px);
+    }
+
+    .nav {
+      width: min(1120px, calc(100% - 32px));
+      min-height: 64px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      font-size: 0.88rem;
+      font-weight: 850;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      color: rgba(255, 255, 255, 0.74);
+      font-size: 0.93rem;
+    }
+
+    .nav-links a {
+      padding: 8px 0;
+      border-bottom: 2px solid transparent;
+    }
+
+    .nav-links a:hover {
+      color: white;
+      border-bottom-color: var(--amber);
+    }
+
+    .hero {
+      min-height: calc(100vh - 64px);
+      display: grid;
+      align-items: center;
+      color: white;
+      background:
+        linear-gradient(130deg, rgba(16, 51, 48, 0.98) 0%, rgba(20, 78, 72, 0.94) 54%, rgba(223, 233, 221, 0.9) 54.2%, rgba(245, 247, 244, 0.96) 100%);
+      overflow: hidden;
+    }
+
+    .hero-inner {
+      width: min(1120px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 76px 0 46px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.02fr) minmax(330px, 0.78fr);
+      gap: 56px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      margin: 0 0 18px;
+      color: #f5ce83;
+      font-size: 0.78rem;
+      font-weight: 850;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+    }
+
+    h1,
+    h2,
+    h3,
+    p {
+      margin-top: 0;
+    }
+
+    h1 {
+      max-width: 720px;
+      margin-bottom: 18px;
+      font-size: clamp(3.3rem, 7.4vw, 7rem);
+      line-height: 0.92;
+      font-weight: 850;
+      letter-spacing: 0;
+    }
+
+    .lede {
+      max-width: 42rem;
+      margin-bottom: 26px;
+      color: rgba(255, 255, 255, 0.83);
+      font-size: clamp(1.08rem, 1.8vw, 1.28rem);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 30px;
+    }
+
+    .button {
+      min-height: 46px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 11px 18px;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      border-radius: var(--radius);
+      background: rgba(255, 255, 255, 0.12);
+      color: white;
+      font-weight: 800;
+      transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease;
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+      border-color: rgba(255, 255, 255, 0.58);
+      background: rgba(255, 255, 255, 0.18);
+    }
+
+    .button.primary {
+      border-color: var(--amber);
+      background: var(--amber);
+      color: #1f2119;
+      box-shadow: 0 14px 34px rgba(230, 170, 71, 0.28);
+    }
+
+    .signal-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      max-width: 690px;
+    }
+
+    .signal {
+      min-height: 106px;
+      padding: 15px;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: var(--radius);
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+    }
+
+    .signal strong {
+      display: block;
+      margin-bottom: 5px;
+      color: white;
+      font-size: 1rem;
+    }
+
+    .signal span {
+      color: rgba(255, 255, 255, 0.72);
+      font-size: 0.9rem;
+    }
+
+    .portrait-card {
+      align-self: stretch;
+      display: grid;
+      align-content: end;
+      justify-items: center;
+      gap: 18px;
+      color: var(--ink);
+    }
+
+    .portrait-frame {
+      width: min(390px, 100%);
+      padding: 14px;
+      border: 1px solid rgba(20, 32, 29, 0.12);
+      border-radius: var(--radius);
+      background: rgba(255, 255, 255, 0.88);
+      box-shadow: var(--shadow);
+    }
+
+    .portrait-frame img {
+      width: 100%;
+      aspect-ratio: 1;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+
+    .portrait-note {
+      width: min(390px, 100%);
+      padding: 18px;
+      border-radius: var(--radius);
+      background: white;
+      box-shadow: 0 12px 34px rgba(20, 32, 29, 0.1);
+    }
+
+    .portrait-note strong {
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    .portrait-note span {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    main {
+      background: var(--paper);
+    }
+
+    .section {
+      border-bottom: 1px solid var(--line);
+    }
+
+    .wrap {
+      width: min(1120px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 74px 0;
+    }
+
+    .section-head {
+      display: grid;
+      grid-template-columns: minmax(210px, 0.32fr) minmax(0, 0.68fr);
+      gap: 34px;
+      align-items: start;
+      margin-bottom: 34px;
+    }
+
+    .kicker {
+      margin: 0;
+      color: var(--teal);
+      font-size: 0.76rem;
+      font-weight: 850;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    h2 {
+      margin-bottom: 12px;
+      font-size: clamp(2rem, 4vw, 3.25rem);
+      line-height: 1.04;
+      letter-spacing: 0;
+    }
+
+    .section-head p,
+    .intro p {
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .intro {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(280px, 0.8fr);
+      gap: 26px;
+      align-items: start;
+    }
+
+    .profile-panel {
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--panel);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .profile-strip {
+      height: 9px;
+      background: linear-gradient(90deg, var(--teal), var(--amber), var(--coral), var(--blue));
+    }
+
+    .profile-body {
+      padding: 24px;
+    }
+
+    .profile-body dl {
+      margin: 0;
+      display: grid;
+      gap: 16px;
+    }
+
+    .profile-body dt {
+      color: var(--muted);
+      font-size: 0.76rem;
+      font-weight: 850;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .profile-body dd {
+      margin: 5px 0 0;
+      color: var(--ink);
+      font-weight: 760;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      min-height: 245px;
+      padding: 22px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--panel);
+      box-shadow: 0 12px 34px rgba(20, 32, 29, 0.07);
+    }
+
+    .card .icon {
+      width: 42px;
+      height: 42px;
+      display: grid;
+      place-items: center;
+      margin-bottom: 18px;
+      border-radius: var(--radius);
+      background: #e5f4ef;
+      color: var(--teal);
+      font-weight: 900;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      font-size: 1.16rem;
+      line-height: 1.2;
+    }
+
+    .card p {
+      margin-bottom: 0;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .timeline {
+      display: grid;
+      gap: 14px;
+    }
+
+    .timeline-item {
+      display: grid;
+      grid-template-columns: 190px minmax(0, 1fr);
+      gap: 24px;
+      padding: 24px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--panel);
+    }
+
+    .timeline-item time {
+      color: var(--teal);
+      font-size: 0.82rem;
+      font-weight: 850;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .timeline-item h3 {
+      margin-bottom: 8px;
+      font-size: 1.24rem;
+    }
+
+    .timeline-item p {
+      margin-bottom: 0;
+      color: var(--muted);
+    }
+
+    .contact-band {
+      color: white;
+      background: #102b28;
+    }
+
+    .contact {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .contact h2 {
+      margin-bottom: 10px;
+    }
+
+    .contact p {
+      max-width: 650px;
+      margin-bottom: 0;
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    footer {
+      padding: 26px 0;
+      color: rgba(255, 255, 255, 0.62);
+      background: #102b28;
+      font-size: 0.88rem;
+    }
+
+    footer .wrap {
+      padding: 0;
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    @media (max-width: 880px) {
+      .nav {
+        min-height: 58px;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .hero {
+        min-height: auto;
+        background: linear-gradient(180deg, #173c38 0%, #164a43 66%, #edf3eb 66.2%, #f5f7f4 100%);
+      }
+
+      .hero-inner {
+        min-height: calc(100vh - 58px);
+        padding: 62px 0 34px;
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+
+      .portrait-card {
+        align-content: start;
+      }
+
+      .signal-grid,
+      .cards,
+      .intro,
+      .section-head,
+      .contact {
+        grid-template-columns: 1fr;
+      }
+
+      .timeline-item {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+
+      footer .wrap {
+        flex-direction: column;
+      }
+    }
+
+    @media (max-width: 520px) {
+      h1 {
+        font-size: clamp(3rem, 16vw, 4.7rem);
+      }
+
+      .wrap {
+        padding: 56px 0;
+      }
+
+      .button {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="brand" href="#top">Allwyn Charles</a>
+      <div class="nav-links">
+        <a href="#profile">Profile</a>
+        <a href="#focus">Focus</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">Family Counseling Student</p>
+        <h1>Allwyn Charles</h1>
+        <p class="lede">Master’s student in Family Counseling at Madras School of Social Work, building on a BSc Psychology foundation to support individuals, families, and communities with empathy and evidence-informed care.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="resume.html">View Resume</a>
+          <a class="button" href="https://www.linkedin.com/in/allwyn-charles-73a2a3281/" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+        <div class="signal-grid" aria-label="Profile highlights">
+          <div class="signal">
+            <strong>Family Counseling</strong>
+            <span>Focused on relationships, communication, family systems, and emotional wellbeing.</span>
+          </div>
+          <div class="signal">
+            <strong>Psychology Base</strong>
+            <span>BSc Psychology background with interest in assessment, listening, and human behavior.</span>
+          </div>
+          <div class="signal">
+            <strong>Social Work Lens</strong>
+            <span>Training toward community-aware, ethical, and person-centered practice.</span>
+          </div>
+        </div>
+      </div>
+      <aside class="portrait-card" aria-label="Allwyn Charles portrait">
+        <div class="portrait-frame">
+          <img src="assets/allwyn-headshot.jpeg" alt="Allwyn Charles">
+        </div>
+        <div class="portrait-note">
+          <strong>Current academic path</strong>
+          <span>Master’s degree in Family Counseling, Madras School of Social Work.</span>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <main>
+    <section class="section" id="profile">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Profile</p>
+          <div>
+            <h2>A developing counseling professional with a psychology foundation.</h2>
+            <p>Allwyn is preparing for a career in family counseling, bringing together psychology training, social work values, and a calm interest in helping people understand themselves and their relationships more clearly.</p>
+          </div>
+        </div>
+        <div class="intro">
+          <div>
+            <p>His academic journey connects the study of human behavior with practical counseling skills. Through postgraduate training at Madras School of Social Work, Allwyn is developing competencies in empathetic listening, case understanding, family dynamics, ethical practice, and psychosocial support.</p>
+            <p>He is well positioned for internships, fieldwork, counseling support roles, student mental health initiatives, NGO projects, and entry-level opportunities that value compassion, discipline, confidentiality, and a learner’s mindset.</p>
+          </div>
+          <aside class="profile-panel" aria-label="Profile facts">
+            <div class="profile-strip"></div>
+            <div class="profile-body">
+              <dl>
+                <div>
+                  <dt>Name</dt>
+                  <dd>Allwyn Charles</dd>
+                </div>
+                <div>
+                  <dt>Current Study</dt>
+                  <dd>Master’s in Family Counseling</dd>
+                </div>
+                <div>
+                  <dt>Institution</dt>
+                  <dd>Madras School of Social Work</dd>
+                </div>
+                <div>
+                  <dt>Undergraduate Degree</dt>
+                  <dd>BSc Psychology, Patrician College of Arts and Science</dd>
+                </div>
+              </dl>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="focus">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Focus</p>
+          <div>
+            <h2>Counseling skills shaped for people-facing work.</h2>
+            <p>The portfolio highlights areas that fit Allwyn’s academic direction and can be expanded as fieldwork, internships, and projects are added.</p>
+          </div>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <div class="icon">01</div>
+            <h3>Family & Relationship Support</h3>
+            <p>Interest in family systems, communication patterns, conflict navigation, emotional safety, and practical support for healthier relationships.</p>
+          </article>
+          <article class="card">
+            <div class="icon">02</div>
+            <h3>Psychological Understanding</h3>
+            <p>Undergraduate psychology training that supports observation, reflective thinking, developmental awareness, and basic assessment literacy.</p>
+          </article>
+          <article class="card">
+            <div class="icon">03</div>
+            <h3>Ethical Helping Practice</h3>
+            <p>Growing orientation toward confidentiality, boundaries, cultural sensitivity, documentation, and respectful support for diverse clients.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Education</p>
+          <div>
+            <h2>Academic background in counseling and psychology.</h2>
+            <p>A clear education path from psychology into family counseling, suitable for counseling internships, mental health support programs, and social work field placements.</p>
+          </div>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <time>Present</time>
+            <div>
+              <h3>Master’s Degree in Family Counseling</h3>
+              <p>Madras School of Social Work. Current postgraduate study focused on counseling practice, family wellbeing, psychosocial support, and social work-informed helping skills.</p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <time>Completed</time>
+            <div>
+              <h3>BSc Psychology</h3>
+              <p>Patrician College of Arts and Science. Undergraduate foundation in psychology, human behavior, development, mental processes, and research-oriented learning.</p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <time>Next</time>
+            <div>
+              <h3>Fieldwork, Internship & Practice Growth</h3>
+              <p>Ready to build practical experience through supervised counseling exposure, community outreach, case documentation, psychoeducation, and student wellbeing initiatives.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-band" id="contact">
+      <div class="wrap contact">
+        <div>
+          <p class="kicker">Contact</p>
+          <h2>Connect with Allwyn Charles.</h2>
+          <p>For current academic updates, networking, internships, and professional opportunities, connect through LinkedIn or use the prepared resume page.</p>
+        </div>
+        <div class="hero-actions">
+          <a class="button primary" href="resume.html">Resume</a>
+          <a class="button" href="https://www.linkedin.com/in/allwyn-charles-73a2a3281/" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>Allwyn Charles Portfolio</span>
+      <span>Family Counseling | Psychology | Social Work</span>
+    </div>
+  </footer>
+</body>
+</html>
